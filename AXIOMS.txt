@@ -1,0 +1,9 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'OptimalDesign.initial_exact' does not depend on any axioms
+'OptimalDesign.unsafe_exact' does not depend on any axioms
+'OptimalDesign.loss_increases' does not depend on any axioms
+'OptimalDesign.endpoint_exact' does not depend on any axioms
+'OptimalDesign.endpoint_improves' does not depend on any axioms
+'OptimalDesign.unsafe_weight_ratio' does not depend on any axioms
+'OptimalDesign.endpoint_weight_ratio' does not depend on any axioms
+'OptimalDesign.two_term_gap' depends on axioms: [propext]
